@@ -1,5 +1,9 @@
 <div align="center">
 
+<img src="./assets/bat_logo_transparent.png" width="130" alt="Batman Insignia" />
+
+<br/>
+
 <img src="./assets/batman-header.svg" width="100%" alt="Batcomputer Archive // Vamshi R. Yadav" />
 
 <br/>
