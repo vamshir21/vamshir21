@@ -10,12 +10,11 @@
 [![Status](https://img.shields.io/badge/⚡_BATCOMPUTER-ONLINE-08090c?style=for-the-badge&logoColor=f5c518&labelColor=161b22&color=f5c518)](#)
 
 ```text
- __________________________________________________________________________________
-|                                                                                  |
-|   [!] BATCOMPUTER PROTOCOL // DOSSIER #21                                        |
-|   [>] IDENTITY: VAMSHI R. YADAV                                                  |
-|   [#] DIRECTIVE: "Learn deeply. Build independently. Ship continuously."         |
-|__________________________________________________________________________________|
+ ──────────────────────────────────────────────────────────
+  [!] BATCOMPUTER PROTOCOL // DOSSIER #21
+  [>] IDENTITY: VAMSHI R. YADAV
+  [#] DIRECTIVE: Learn deeply. Build independently.
+ ──────────────────────────────────────────────────────────
 ```
 
 </div>
@@ -27,30 +26,26 @@
 > *"It's not who I am underneath, but what I do that defines me."*  
 > — **The Dark Knight**
 
-I'm an **Artificial Intelligence and Machine Learning** graduate passionate about engineering resilient, production-grade software systems that unite intelligent automation, backend infrastructure, and streamlined user experiences.
+I'm an **Artificial Intelligence and Machine Learning** graduate passionate about building practical software systems that combine intelligent automation, backend engineering, and modern user experiences.
 
-I operate across the entire engineering pipeline — from architecting high-throughput APIs and structuring transactional databases to integrating deep learning models and crafting intuitive interfaces.
+I enjoy working across the stack — from designing APIs and structuring databases to integrating machine learning models and building intuitive interfaces.
 
-My engineering philosophy centers on peeling back abstractions to understand how distributed systems behave internally, writing robust and maintainable code, and deploying software that solves concrete, real-world problems.
+My focus is on understanding how systems work internally, writing maintainable code, and building products that solve real-world problems.
 
-```
-┌────────────────────────────┬────────────────────────────────────────────────────────┐
-│ PARAMETER                  │ TELEMETRY INTELLIGENCE                                 │
-├────────────────────────────┼────────────────────────────────────────────────────────┤
-│ 🎓 Education               │ Artificial Intelligence & Machine Learning Graduate   │
-│ ⚙️ Primary Focus           │ Backend Engineering · AI/ML Systems · System Design    │
-│ 🧠 Research & Recon        │ Distributed Systems · NLP · Computer Vision · Cloud    │
-│ 🔭 Current Exploration     │ Scalable Backend Architectures & Autonomous AI Systems  │
-│ 🚀 Operational Philosophy  │ Learn deeply. Build independently. Ship continuously.  │
-└────────────────────────────┴────────────────────────────────────────────────────────┘
-```
+| Specification | Telemetry Intelligence |
+| :--- | :--- |
+| **🎓 Education** | Artificial Intelligence & Machine Learning Graduate |
+| **⚙️ Primary Focus** | Backend Engineering · AI/ML Systems · System Design |
+| **🧠 Interests & Recon** | Distributed Systems · NLP · Computer Vision · Cloud Computing |
+| **🔭 Radar Target** | Scalable Backend Architectures & AI-Powered Applications |
+| **🚀 Philosophy** | *Learn deeply. Build independently. Ship continuously.* |
 
 ---
 
 ### ⚡ `02 // TACTICAL ARSENAL` · Tech Stack
 
 ```text
-[BATCOMPUTER] LOADING ARSENAL MODULES... READY.
+[BATCOMPUTER] LOADING TACTICAL ARSENAL... READY.
 ```
 
 #### ❯ PROGRAMMING LANGUAGES
@@ -58,27 +53,27 @@ My engineering philosophy centers on peeling back abstractions to understand how
   <img src="https://skillicons.dev/icons?i=python,java,c,cpp,javascript,typescript&theme=dark" alt="Programming Languages" />
 </p>
 
-#### ❯ BACKEND ENGINEERING & APIS
+#### ❯ BACKEND DEVELOPMENT & APIS
 <p align="left">
   <img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs,express&theme=dark" alt="Backend Technologies" />
 </p>
 
-#### ❯ CLIENT INTERFACES & FRONTEND
+#### ❯ FRONTEND DEVELOPMENT
 <p align="left">
   <img src="https://skillicons.dev/icons?i=react,vite,html,css,tailwind&theme=dark" alt="Frontend Technologies" />
 </p>
 
-#### ❯ AI / MACHINE LEARNING & COMPUTER VISION
+#### ❯ AI / MACHINE LEARNING
 <p align="left">
   <img src="https://skillicons.dev/icons?i=pytorch,opencv,sklearn&theme=dark" alt="AI and Machine Learning" />
 </p>
 
-#### ❯ DATA VAULTS & STORAGE
+#### ❯ DATABASES
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,sqlite&theme=dark" alt="Databases" />
+  <img src="https://skillicons.dev/icons?i=mysql,sqlite,postgres&theme=dark" alt="Databases" />
 </p>
 
-#### ❯ CLOUD, DEVOPS & INFRASTRUCTURE
+#### ❯ CLOUD, DEVOPS & TOOLS
 <p align="left">
   <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,aws,azure,git,github,vscode&theme=dark" alt="Tools and Infrastructure" />
 </p>
@@ -87,107 +82,95 @@ My engineering philosophy centers on peeling back abstractions to understand how
 
 ### 📂 `03 // CLASSIFIED OPERATIONS` · Featured Projects
 
-A curated selection of mission-critical applications, backend systems, and AI-powered solutions engineered from the ground up:
+A selection of applications, engineering systems, and AI-powered solutions I've built:
 
 > #### 🎬 `CineTrack` // Personal Media Library & Streaming Platform
-> **Architecture:** `Local-First Streaming Engine` · `Full-Stack Architecture`  
-> A Netflix-inspired, local-first media management platform designed to organize locally stored movies and TV shows, track playback progress across sessions, and stream content seamlessly to any device across a local area network.  
-> `Media Management` `Local Streaming` `LAN Architecture`
+> A Netflix-inspired, local-first media management platform designed to organize locally stored movies and TV shows, track playback progress, and enable streaming across devices on a local network.  
+> `Media Management` · `Local-First Streaming` · `LAN Architecture`
 
 <br/>
 
 > #### 🦇 `BatDesk` // Device Monitoring & Management Dashboard
-> **Architecture:** `FastAPI` · `Python` · `Hardware Telemetry` · `System Daemon`  
-> A lightweight, real-time device surveillance dashboard engineered with Python and FastAPI to track system health metrics, CPU/memory utilization, network throughput, and hardware status through a responsive web interface.  
-> `Python` `FastAPI` `Hardware Telemetry` `Web Dashboard`  
+> A lightweight device monitoring dashboard built with Python and FastAPI to monitor system health, resource utilization, network information, and device status through a web-based interface.  
+> `Python` · `FastAPI` · `Hardware Telemetry` · `Web Dashboard`  
 > 🔗 [**View Repository →**](https://github.com/vamshir21/batdesk)
 
 <br/>
 
 > #### 📋 `LeanBoard` // AI-Powered Project Management System
-> **Architecture:** `Finite State Machine` · `Kanban Engine` · `AI Task Generation`  
-> A full-stack project management platform built around robust Kanban workflows, finite state machine (FSM) task transitions, and integrated AI automation for dynamic task decomposition and sprint backlog refinement.  
-> `Kanban Engine` `Finite State Machines` `Full Stack` `AI Workflows`  
+> A full-stack project management application featuring Kanban workflows, finite state machine-based task transitions, and AI-powered task generation and enhancement.  
+> `Kanban Engine` · `Finite State Machines` · `AI Workflows` · `Full Stack`  
 > 🔗 [**View Repository →**](https://github.com/vamshir21/project-tracker)
 
 <br/>
 
 > #### 🌶️ `Chilli Leaf Disease Detection` // Computer Vision & Deep Learning
-> **Architecture:** `Deep Learning` · `Image Processing` · `Plant Pathology AI`  
-> An automated agricultural diagnostic pipeline designed to detect powdery mildew and early pathology in chilli crops using computer vision feature extraction and convolutional neural networks.  
-> `Computer Vision` `Deep Learning` `OpenCV` `PyTorch`
+> An AI-based plant disease detection project focused on identifying powdery mildew in chilli leaves using image processing and deep learning techniques.  
+> `Computer Vision` · `Deep Learning` · `Image Processing` · `PyTorch`
 
 <br/>
 
-> #### ⚖️ `Terms & Conditions Analyzer` // NLP Legal Intelligence
-> **Architecture:** `Natural Language Processing` · `Risk Identification` · `Doc Intelligence`  
-> A document analysis engine that digests voluminous Terms & Conditions agreements, isolates critical and predatory clauses, flags hidden liabilities, and generates plain-language executive summaries using NLP pipelines.  
-> `NLP` `Text Summarization` `Risk Analysis` `Document AI`
+> #### ⚖️ `Terms & Conditions Analyzer` // NLP-Powered Legal Document Analysis
+> A web application that analyzes lengthy Terms & Conditions documents, identifies important clauses, highlights potential risks, and generates simplified summaries using NLP.  
+> `NLP` · `Text Summarization` · `Risk Analysis` · `Document Intelligence`
 
 <br/>
 
 > #### 📄 `Insurance Document Parser` // Rule-Based Document Intelligence
-> **Architecture:** `Python Pipeline` · `Regex Pattern Engine` · `Structured JSON Output`  
-> An automated extraction engine engineered to parse noisy, semi-structured insurance policy documents, extract key policy and financial terms, and emit strictly validated JSON schemas for health and motor policies.  
-> `Python Pipeline` `Rule Engine` `Data Extraction` `Schema Validation`
+> A Python-based parsing pipeline that processes noisy insurance document text, extracts policy and financial information, and generates structured JSON for motor and health insurance policies.  
+> `Python Pipeline` · `Rule-Based Parsing` · `Structured JSON` · `Schema Validation`
 
 <br/>
 
-> #### 🧾 `Invoice QC Service` // Automated Extraction & Quality Control
-> **Architecture:** `FastAPI` · `PDF Extraction Engine` · `Financial Validation Logic`  
-> A FastAPI-powered auditing microservice that extracts structured accounting data from German PDF invoices and enforces automated cross-validation on tax calculations, totals, and mandatory commercial compliance fields.  
-> `FastAPI` `PDF Extraction` `Validation Engine` `Financial Auditing`
+> #### 🧾 `Invoice QC Service` // Automated Invoice Extraction & Validation
+> A FastAPI-powered service that extracts structured information from German invoice PDFs and validates financial calculations, mandatory fields, and business rules through an automated quality-control pipeline.  
+> `FastAPI` · `PDF Extraction` · `Validation Engine` · `Automated QC`
 
 <br/>
 
-> #### 💱 `Currency Exchange API` // Backend Aggregation Engine
-> **Architecture:** `Node.js` · `Express` · `MySQL` · `Real-Time Slip Calculation`  
-> A high-throughput financial data aggregation API that continuously monitors multiple currency exchange sources for USD-to-ARS rates, persists time-series quote data in MySQL, and computes sliding-window averages and percentage slippage.  
-> `Node.js` `Express` `MySQL` `Data Aggregation` `Financial API`
+> #### 💱 `Currency Exchange API` // Backend Data Aggregation Service
+> A Node.js and Express API that collects USD-to-ARS exchange rates from multiple sources, stores quotes in MySQL, and calculates average exchange rates and percentage slippage.  
+> `Node.js` · `Express` · `MySQL` · `Data Aggregation` · `Financial Service`
 
 ---
 
 ### 🧠 `04 // RADAR & SURVEILLANCE` · Engineering Interests
 
-High-priority domains and technical layers continuously under active exploration:
+Things I enjoy exploring and understanding in depth:
 
-| Sector Code | Technical Domain | Engineering Objective |
+| Code | Domain | Focus Area |
 | :---: | :--- | :--- |
-| `[SYS_01]` | **Backend Architecture** | High-throughput REST & RPC design, fault-tolerant patterns |
-| `[SYS_02]` | **Database Engineering** | Schema normalization, indexing strategies & query optimization |
-| `[SYS_03]` | **Operating Systems** | Linux kernel concepts, process scheduling & memory layout |
-| `[SYS_04]` | **Distributed Systems** | Network protocols, event-driven pipelines & horizontal scaling |
-| `[SYS_05]` | **Applied Machine Learning** | Model quantization, inference latency & production serving |
-| `[SYS_06]` | **Natural Language Processing** | Semantic retrieval, embedding pipelines & document parsing |
-| `[SYS_07]` | **Computer Vision** | Deep learning visual pipelines, edge inference & image analysis |
-| `[SYS_08]` | **Cloud Infrastructure** | Containerization with Docker, cloud orchestration & AWS/Azure |
-| `[SYS_09]` | **System Architecture** | Resilient API contracts, caching layers & data modeling |
-| `[SYS_10]` | **Developer Tooling** | Automation scripts, developer experience & internal CLI utilities |
+| `[SYS_01]` | **Backend Architecture** | Backend architecture and API design |
+| `[SYS_02]` | **Database Engineering** | Database engineering and query optimization |
+| `[SYS_03]` | **Operating Systems** | Operating systems and Linux internals |
+| `[SYS_04]` | **Computer Networks** | Computer networks and distributed systems |
+| `[SYS_05]` | **Machine Learning** | Machine learning and applied AI |
+| `[SYS_06]` | **Natural Language Processing** | Natural Language Processing |
+| `[SYS_07]` | **Computer Vision** | Computer vision and deep learning pipelines |
+| `[SYS_08]` | **Cloud Infrastructure** | Cloud infrastructure and containerization |
+| `[SYS_09]` | **System Design** | System design and software architecture |
+| `[SYS_10]` | **Developer Tooling** | Automation and developer tooling |
 
 ---
 
-### 🌃 `05 // OFF-DUTY LOGS` · Beyond the Code
+### 🌃 `05 // OFF-DUTY LOGS` · Beyond Code
 
 > *"I believe the best way to learn engineering is to build, break, understand, and rebuild."*
 
-When stepping back from the terminal, I'm usually:
-* 🔬 Experimenting with hardware interfaces and embedded projects
-* ⚡ Investigating new technology stacks and emerging developer tools
-* 🎬 Watching cinematic noir and psychological thrillers
-* 📐 Blueprinted architectural sketches for upcoming open-source tools
+When I'm not coding, I'm usually exploring new technologies, experimenting with hardware, watching movies, or working on ideas for the next project.
 
 ---
 
-### 📊 `06 // BATCOMPUTER SURVEILLANCE` · GitHub Telemetry
+### 📊 `06 // BATCOMPUTER SURVEILLANCE` · GitHub Activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=vamshir21&show_icons=true&bg_color=08090c&title_color=f5c518&text_color=c5c6c7&icon_color=f5c518&border_color=1f2533&hide_border=false&count_private=true" height="165" alt="GitHub Statistics" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vamshir21&layout=compact&bg_color=08090c&title_color=f5c518&text_color=c5c6c7&icon_color=f5c518&border_color=1f2533&hide_border=false" height="165" alt="Most Used Languages" />
+<img src="https://github-readme-stats.vercel.app/api?username=vamshir21&show_icons=true&theme=github_dark&hide_border=true&count_private=true" height="165" alt="GitHub Statistics" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vamshir21&layout=compact&theme=github_dark&hide_border=true" height="165" alt="Most Used Languages" />
 
 <br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=vamshir21&theme=dark&background=08090c&ring=f5c518&fire=f5c518&currStreakNum=f5c518&border=1f2533&hide_border=false" height="165" alt="GitHub Streak" />
+<img src="https://streak-stats.demolab.com?user=vamshir21&theme=github-dark-blue&hide_border=true" height="165" alt="GitHub Streak" />
 
 </div>
 
@@ -197,7 +180,7 @@ When stepping back from the terminal, I'm usually:
 
 <div align="center">
 
-Interested in collaborating, discussing engineering architectures, or building something impactful?
+Interested in collaborating, discussing engineering, or building something interesting?
 
 ### **Let's build something meaningful.**
 
@@ -212,12 +195,10 @@ Interested in collaborating, discussing engineering architectures, or building s
 <br/><br/>
 
 ```text
- __________________________________________________________________________
-|                                                                          |
-|   "Building things that matter, one commit at a time."                   |
-|                                                                          |
-|   [STATUS: COMM TRANSMISSION ACTIVE] // [KEY: VERIFIED]                  |
-|__________________________________________________________________________|
+ ──────────────────────────────────────────────────────────
+  "Building things that matter, one commit at a time."
+  [STATUS: COMM TRANSMISSION ACTIVE] // [KEY: VERIFIED]
+ ──────────────────────────────────────────────────────────
 ```
 
 </div>
