@@ -74,12 +74,12 @@
 
   <!-- Bottom Telemetry HUD Bar -->
   <g transform="translate(425, 246)">
-    <rect x="-370" y="-15" width="740" height="24" fill="#090c12" rx="4" stroke="#1d2331" stroke-width="1" />
-    <text x="-350" y="1" font-family="'SF Mono', 'Courier New', monospace" font-size="9" fill="#00ff66" font-weight="600">● SYS_ONLINE</text>
-    <text x="-240" y="1" font-family="'SF Mono', 'Courier New', monospace" font-size="9" fill="#8b949e">CLEARANCE: <tspan fill="#f5c518">LEVEL-01</tspan></text>
-    <text x="-60" y="1" font-family="'SF Mono', 'Courier New', monospace" font-size="9" fill="#8b949e">SECTOR: <tspan fill="#ffffff">BANGALORE // IN</tspan></text>
-    <text x="140" y="1" font-family="'SF Mono', 'Courier New', monospace" font-size="9" fill="#8b949e">STATUS: <tspan fill="#f5c518">DEPLOYING CODE</tspan></text>
-    <text x="310" y="1" font-family="'SF Mono', 'Courier New', monospace" font-size="9" fill="#00ff66">BAT_LINK: OK</text>
+    <rect x="-375" y="-15" width="750" height="24" fill="#090c12" rx="4" stroke="#1d2331" stroke-width="1" />
+    <text x="-355" y="1" font-family="'SF Mono', 'Courier New', monospace" font-size="9" fill="#00ff66" font-weight="600">● SYS_ONLINE</text>
+    <text x="-245" y="1" font-family="'SF Mono', 'Courier New', monospace" font-size="9" fill="#8b949e">CLEARANCE: <tspan fill="#f5c518">LEVEL-01</tspan></text>
+    <text x="-70" y="1" font-family="'SF Mono', 'Courier New', monospace" font-size="9" fill="#8b949e">SECTOR: <tspan fill="#ffffff">BANGALORE // IN</tspan></text>
+    <text x="120" y="1" font-family="'SF Mono', 'Courier New', monospace" font-size="9" fill="#8b949e">STATUS: <tspan fill="#f5c518">DEPLOYING CODE</tspan></text>
+    <text x="285" y="1" font-family="'SF Mono', 'Courier New', monospace" font-size="9" fill="#00ff66">BAT_LINK: OK</text>
   </g>
 
   <!-- Scanline Overlay -->
